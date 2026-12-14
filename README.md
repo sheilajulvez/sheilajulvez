@@ -39,7 +39,7 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40"/>
 <img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Anthropic" title="Anthropic (Claude, Claude Code)" width="40" height="40"/>
-<img src="https://cdn.simpleicons.org/openai/white" alt="OpenAI" title="OpenAI" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/dark/openai.png" alt="OpenAI" title="OpenAI" width="40" height="40"/>
 <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks" title="Databricks" width="40" height="40"/>
 </p>
 
