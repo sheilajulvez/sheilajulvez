@@ -35,6 +35,7 @@
 
 <h3 align="left">Some projects:</h3>
 
+- 🧠 [**CogniFit 5.0 → 6.0**](https://www.cognifit.com) — co-built and led the new CogniFit app (iOS, Android & web, 18 languages): guided assessments, subscriptions, onboarding funnels and accessibility for users over 65
+- 🏃‍♀️ **CogniFit Sports** — a new iOS & Android app that trains body and mind in the same session, which I'm building on my own
 - 🛠️ [**VeryReal**](https://github.com/UCM-FDI-DISIA/VeryReal) — game engine in C++ (Ogre, Bullet, FMOD, Lua), built by a team of 10
 - ⚔️ [**The Fifth Element**](https://github.com/UCM-FDI-DISIA/Selery-Studios) — released game in C++/SDL2: exploration, puzzles and beat 'em up combat
-- 🛼 [**PVLI-22-23-G12**](https://github.com/sheilajulvez/PVLI-22-23-G12) — web game in JavaScript with Phaser
